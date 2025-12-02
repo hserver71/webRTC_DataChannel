@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>WebRTC DataChannel + HLS with MSE</title>
+    <style>
+        body { font-family: Arial; margin: 20px; }
+        #video { width: 640px; height: 360px; background: #000; }
+        #log { height: 200px; overflow-y: auto; border: 1px solid #ccc; padding: 10px; font-size: 12px; }
+        button { margin: 5px; padding: 10px; }
+        .status { margin: 10px 0; padding: 10px; background: #f0f0f0; }
+    </style>
+</head>
+<body>
+    <h1>WebRTC DataChannel + HLS Streaming</h1>
+    
+    <div class="status">
+        <div>Status: <span id="status">Disconnected</span></div>
+        <div>Peers: <span id="peerCount">0</span></div>
+    </div>
+    
+    <div>
+        <button id="connectBtn">Connect</button>
+        <button id="startStreamBtn" disabled>Start HLS Stream</button>
+        <button id="sendDataBtn" disabled>Send Test Data</button>
+    </div>
+    
+    <video id="video" controls></video>
+    
+    <div id="log"></div>
+    
+    <script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
+    <script src="app.js"></script>
+</body>
+</html>
+
